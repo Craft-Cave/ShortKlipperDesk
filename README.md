@@ -36,7 +36,7 @@ ShortKlipperDesk is a compact desktop widget for monitoring and controlling 3D p
 
 ## Installation
 
-1. Download `ShortKlipperDesk_Win64.zip` from the [latest release](../../releases/latest).
+1. Download [ShortKlipperDesk_Win64.zip](ShortKlipperDesk_Win64.zip).
 2. Extract it to a permanent folder and run `ShortKlipperDesk.exe`.
 3. Enter a printer name and its Moonraker address in Settings, for example `http://192.168.0.17:7125`.
 4. Choose your widget contents and language, then select **Save and apply**.
