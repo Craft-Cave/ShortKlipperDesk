@@ -1,4 +1,4 @@
-# ShortKlipperDesk 2.8.1
+# Short Klipper Desk 2.8.1
 
 A compact Klipper/Moonraker widget for Windows 10/11 x64. Monitor your printer, see its camera, and access the controls you use most directly from the desktop.
 
