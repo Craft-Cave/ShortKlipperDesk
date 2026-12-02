@@ -1,26 +1,24 @@
-# Текст поста для анонса
+# Launch post
 
-🟠🟢 **ShortKlipperDesk — Klipper прямо на рабочем столе Windows**
+🟠🟢 **ShortKlipperDesk — Klipper on your Windows desktop**
 
-Сделал компактный виджет для принтера: видно ход печати, температуры, скорость, поток и камеру. Нужные показатели выбираются отдельно для каждого принтера, а плитки можно переставлять перетаскиванием.
+I built a compact printer widget that shows print progress, temperatures, speed, flow and the camera feed. Choose the information you want for each printer and drag tiles to arrange them.
 
-Из виджета можно менять температуру и другие поддерживаемые параметры, переключать свет и вентиляторы, запускать выбранные макросы, ставить печать на паузу и останавливать её. Для камеры и миниатюры модели есть отдельные режимы; в совместном режиме при наведении вместо камеры появляется миниатюра.
+You can adjust temperatures and other supported values, toggle lights and fans, run selected macros, pause a print or stop it with confirmation. Choose the camera, the model thumbnail, or both. In combined mode, hovering over the camera shows the model thumbnail instead.
 
-Окно свободно растягивается, высота камеры настраивается отдельно. В режиме виджета программа живёт в трее, а настройки открываются как обычное окно на панели задач. Есть автозапуск и поддержка нескольких принтеров.
+Resize the widget freely and adjust the camera height independently. The widget lives in the notification area, while Settings opens as a regular taskbar window. Multiple printers and optional Windows startup are supported.
 
 **Windows 10/11 x64 · Klipper + Moonraker**
 
-🔗 Скачать и посмотреть инструкцию: **[вставить ссылку на GitHub Release]**
+🔗 **[Download ShortKlipperDesk](https://github.com/4sb7tp6dyc-boop/ShortKlipperDesk/blob/main/ShortKlipperDesk_Win64.zip)** · [Setup and controls](https://github.com/4sb7tp6dyc-boop/ShortKlipperDesk#readme)
 
-Если проверите на своём принтере, напишите, какая у вас конфигурация и что стоит улучшить. Особенно полезны сообщения с шагами воспроизведения ошибок.
+If you try it with your printer, tell me about your setup and what I should improve. Bug reports with steps to reproduce are especially helpful.
 
 ---
 
-## Карусель / вложения к посту
+## Images for the post
 
-1. `templates/cover-empty.png` — первая картинка, название и виджет.
-2. `templates/controls-empty.png` — интерактивные плитки и управление.
-3. `templates/camera-empty.png и templates/model-empty.png` — смена камеры на миниатюру при наведении.
-4. `templates/recovery-empty.png` — окно восстановления после сбоя Klipper.
-
-Все шаблоны пустые. Перед публикацией вставьте в них реальные скриншоты приложения.
+1. `templates/cover-empty.png` — cover with the widget.
+2. `templates/controls-empty.png` — interactive tiles and controls.
+3. `templates/camera-empty.png` and `templates/model-empty.png` — camera and model thumbnail.
+4. `templates/recovery-empty.png` — Klipper recovery dialog.
