@@ -1,7 +1,7 @@
 <div align="center">
   <img src="templates/cover-empty.png" alt="ShortKlipperDesk — Klipper desktop widget for Windows" width="100%">
 
-  # ShortKlipperDesk
+  # Short Klipper Desk
 
   **Klipper controls on your Windows desktop.**
 
