@@ -1,0 +1,4 @@
+Klipper mark from docs/img/klipper.svg, paths path2 and path35.
+https://github.com/Klipper3d/klipper/blob/master/docs/img/klipper.svg
+Attribution: Klipper contributors including Thomas Herrman, Michael J Shephard, Jonne Kuusela and Kevin O'Connor.
+ShortKlipperDesk adaptation: symbol without the wordmark, recoloured green and orange and centred for use as a Windows icon. The SVG source and GPL version 2 license text are included.
